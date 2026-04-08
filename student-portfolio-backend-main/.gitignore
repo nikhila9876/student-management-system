@@ -1,0 +1,12 @@
+target/
+uploads/
+data/
+logs/
+*.log
+.env
+.idea/
+.vscode/
+.classpath
+.project
+.settings/
+bin/
